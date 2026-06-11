@@ -1,0 +1,1 @@
+Authentication requires passing your API key in the Authorization header as a Bearer token. Without a valid token the API returns 401 Unauthorized. Always keep your API key secret and never expose it in client side code.

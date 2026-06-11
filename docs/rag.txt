@@ -1,0 +1,1 @@
+RAG stands for Retrieval Augmented Generation. It retrieves relevant context from a knowledge base and feeds it to a large language model to generate accurate grounded answers. RAG helps LLMs answer questions accurately without retraining the model.

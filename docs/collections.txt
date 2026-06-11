@@ -1,0 +1,1 @@
+A Collection is a searchable knowledge base that holds multiple data sources. You can query all sources in one single request. Collections make retrieval unified and simple across many documents.

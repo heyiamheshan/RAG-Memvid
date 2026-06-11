@@ -1,0 +1,1 @@
+Memvid stores all embeddings and BM25 index inside a single portable mv2 file. No database server is required to search or retrieve data. You can copy the mv2 file anywhere and search it instantly even when offline.
